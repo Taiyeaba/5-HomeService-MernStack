@@ -1,0 +1,433 @@
+[
+  {
+    "categoryName": "Cleaning",
+    "slug": "cleaning",
+    "icon": "https://i.ibb.co.com/x8FTnC6z/icons8-cleaning-100-1-removebg-preview.png",
+    "services": [
+      {
+        "number": "clean-1",
+        "title": "House Cleaning",
+        "providerName": "Jenny Wilson",
+        "email": "jenny.wilson@gmail.com",
+        "location": "255 Grand Park Ave, New York",
+        "price": 3000,
+        "image": "https://i.ibb.co.com/kT54sGq/young-beautiful-girl-apron-rubber-gloves-showing-cleaning-supplies-smiling-confident.jpg",
+        "description": "Complete house cleaning service covering bedrooms, living rooms, kitchens and bathrooms. Our trained professionals remove dust, dirt, stains and germs using safe and effective cleaning products, ensuring a fresh, hygienic and comfortable living environment for your home.",
+        "rating": 4.8,
+        "gallery": [
+          "https://i.ibb.co.com/xS5M1BQm/wife-picks-up-sofa-while-her-husband-is-cleaning-dust-it-with-vacuum-cleaner.jpg",
+          "https://i.ibb.co.com/zH6cnPWN/chores-woman-cleaning-table-surfcase-with-disinfector.jpg",
+          "https://i.ibb.co.com/0V9q6Ldq/barefoot-girl-doing-house-cleaning-using-microfiber-wet-mop-pad-T7-MK9-R.jpg",
+          "https://i.ibb.co.com/TD1ZcPtW/man-cleaning-his-home.jpg"
+        ]
+      },
+      {
+        "number": "clean-2",
+        "title": "Washing Cloths",
+        "providerName": "Emma Potter",
+        "email": "emma.potter@gmail.com",
+        "location": "525 N Tryon Street, New York",
+        "price": 2000,
+        "image": "https://i.ibb.co.com/W9V5ygr/drycleaner1-removebg-preview-1.png",
+        "description": "Professional cloth washing service designed to clean, disinfect and protect all types of garments. We use proper washing techniques and fabric-friendly detergents to keep your clothes fresh, soft, and long-lasting after every wash.",
+        "rating": 4.7,
+        
+        "gallery": [
+          "https://i.ibb.co.com/5WJ39Yvs/istockphoto-2196163751-612x612.jpg",
+          "https://i.ibb.co.com/R4bKsKdh/front-view-funny-young-couple-sorting-clothes-white-wall.jpg",
+          "https://i.ibb.co.com/7xFXN80C/shutterstock-432743374.jpg"
+        ]
+      },
+      {
+        "number": "clean-3",
+        "title": "Bathroom Cleaning",
+        "providerName": "Henry Wilson",
+        "email": "henry.wilson@gmail.com",
+        "location": "525 N Tryon Street, NC",
+        "price": 1800,
+        "image": "https://i.ibb.co.com/MxBwMWD6/depositphotos-103978340-stock-photo-woman-in-gloves-holding-basin.jpg",
+        "description": "Deep bathroom cleaning service focusing on tiles, toilet, sink, shower area and floors. We eliminate stubborn stains, bacteria and bad odors to maintain a clean, safe and healthy bathroom space.",
+        "rating": 4.6,
+        "gallery": [
+          "https://i.ibb.co.com/Cyhk4vJ/bathroom-mirror-cleaning.jpg",
+          "https://i.ibb.co.com/XrtptR3G/Pink-Shoe-Cleaning-Featured-Images-1.png",
+          "https://i.ibb.co.com/YB54jNVY/unnamed.jpg"
+        ]
+      },
+      {
+        "number": "clean-4",
+        "title": "Carpet Cleaning",
+        "providerName": "Olivia Brown",
+        "email": "olivia.brown@gmail.com",
+        "location": "Brooklyn, NY",
+        "price": 2200,
+        "image": "https://i.ibb.co.com/bqvLZmW/young-man-orange-t-shirt-wearing-rubber-gloves-holding-bucket-mop-looking-camera-with-confident-seri.jpg",
+        "description": "Advanced carpet cleaning service that removes deep dust, allergens and tough stains. Ideal for homes and offices, helping improve indoor air quality while extending the life of your carpets.",
+        "rating": 4.7,
+        "gallery": [
+          "https://i.ibb.co.com/nqqD3HNH/how-to-clean-white-carpet-at-home.jpg",
+          "https://i.ibb.co.com/qM0BK51x/l.jpg",
+          "https://i.ibb.co.com/prxJpKkc/cleaning-300x259.jpg"
+        ]
+      },
+      {
+        "number": "clean-5",
+        "title": "Window Cleaning",
+        "providerName": "Liam Smith",
+        "email": "liam.smith@gmail.com",
+        "location": "Queens, NY",
+        "price": 2500,
+        "image": "https://i.ibb.co.com/Dg99N9MR/young-beautiful-girl-apron-rubber-gloves-holding-basin-with-cleaning-tools-smiling-friendly-showing.jpg",
+        "description": "Professional window cleaning service for homes and offices. Removes dust, water marks and stains from glass surfaces, ensuring crystal-clear windows and better natural lighting.",
+        "rating": 4.8,
+        "gallery": [
+          "https://i.ibb.co.com/9B5s7cV/Howdo-You-Wash-Windowsat-High-Elevations.jpg",        
+          "https://i.ibb.co.com/Cp67nzqq/Maintenance-1024x683.jpg",
+          "https://i.ibb.co.com/TxNW4362/window-cleaning-north-york.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "categoryName": "Repair",
+    "slug": "repair",
+    "icon": "https://i.ibb.co.com/W4JVVhMr/icons8-repair-48-removebg-preview.png",
+    "services": [
+      {
+        "number": "repair-1",
+        "title": "Mobile Repair",
+        "providerName": "Alex Brown",
+        "email": "alex.brown@gmail.com",
+        "location": "Brooklyn, NY",
+        "price": 1200,
+        "image": "https://i.ibb.co.com/GvSD6XKL/young-builder-man-construction-uniform-safety-helmet-holding-smartphone-pointing-with-finger-int-smi.avif",
+        "description": "Comprehensive mobile phone repair service covering screen replacement, battery issues, charging problems and software faults. Our skilled technicians ensure fast, reliable and affordable solutions for all major smartphone brands.",
+        "rating": 4.5,
+          "gallery": [
+          "https://i.ibb.co.com/Y7f0HRzY/istockphoto-1965297713-612x612.jpg",
+          "https://i.ibb.co.com/Y7y4m0pV/militiamobiles-man-8308722-1920.jpg",
+          "https://i.ibb.co.com/GvbtchHm/istockphoto-871927176-612x612.jpg"
+        ]
+      },
+      {
+        "number": "repair-2",
+        "title": "Laptop Repair",
+        "providerName": "John Smith",
+        "email": "john.smith@gmail.com",
+        "location": "Queens, NY",
+        "price": 2500,
+        "image": "https://i.ibb.co.com/gLV5HLT2/laptop-repair-asian-woman-screwdriver-260nw-2495186905-jpj.webp",
+        "description": "Laptop repair service including hardware replacement, software troubleshooting, virus removal and performance optimization. We restore your device to smooth and efficient working condition.",
+        "rating": 4.6,
+        "gallery": [
+          "https://i.ibb.co.com/GvbtchHm/istockphoto-871927176-612x612.jpg",
+          "https://i.ibb.co.com/jkRYSVVx/ai-generated-data-loss-during-the-laptop-repair-process-free-photo.jpg",
+          "https://i.ibb.co.com/g1VDHnk/expert-technician-repairing-computer-components-image-photo.jpg"
+        ]
+      },
+      {
+        "number": "repair-3",
+        "title": "AC Repair",
+        "providerName": "David Lee",
+        "email": "david.lee@gmail.com",
+        "location": "Bronx, NY",
+        "price": 3000,
+        "image": "https://i.ibb.co.com/Szh262L/What-are-the-Key-Points-to-Consider-While-Hiring-Professional-Help-for-HVAC-Heating-and-AC-in-Azle.jpg",
+        "description": "Air conditioner repair and maintenance service ensuring proper cooling, reduced energy consumption and extended unit lifespan. Ideal for homes and offices facing cooling or noise issues.",
+        "rating": 4.7,
+        "gallery": [
+          "https://i.ibb.co.com/DH7fJKsW/ac-repair-750x420.jpg",
+          "https://i.ibb.co.com/5hfp9Y4V/ac-repair-portland-or-1.jpg",
+          "https://i.ibb.co.com/j9GMKhWq/trustworthy-blog17.jpg"
+        ]
+      },
+      {
+        "number": "repair-4",
+        "title": "TV Repair",
+        "providerName": "Sophia Turner",
+        "email": "sophia.turner@gmail.com",
+        "location": "Manhattan, NY",
+        "price": 2800,
+        "image": "https://i.ibb.co.com/ymFmmgHv/pleased-young-builder-woman-uniform-holding-open-end-wrench-points-side-isolated-white-wall-with-cop.avif",
+        "description": "Television repair service handling display problems, sound issues and connectivity faults for LED, LCD and Smart TVs. Reliable service to bring back your entertainment experience.",
+        "rating": 4.6,
+       "gallery": [
+          "https://i.ibb.co.com/nqkZr7y9/istockphoto-1337259218-612x612.jpg",
+          "https://i.ibb.co.com/tp3WW2BH/istockphoto-1066336956-612x612.jpg",
+          "https://i.ibb.co.com/93WGWBPf/skilled-engineer-assembling-custom-pc-computer-hardware-inside-open-case-technologist-working-on-it.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "categoryName": "Painting",
+    "slug": "painting",
+    "icon": "https://i.ibb.co.com/HTXqHK6K/icons8-painting-48-removebg-preview.png",
+    "services": [
+      {
+        "number": "paint-1",
+        "title": "Interior Painting",
+        "providerName": "Taylor Morgan",
+        "email": "TaylorMorgan@gmail.com",
+        "location": "Manhattan, NY",
+        "price": 8000,
+        "image": "https://i.ibb.co.com/JRJg3Tjr/young-builder-woman-construction-uniform-safety-helmet-standing-with-paint-roller-looking-with-smile.avif",
+        "description": "Professional interior painting service that enhances the beauty of your home or office. We use high-quality paints and neat finishing techniques to deliver smooth, long-lasting and elegant results.",
+        "rating": 4.8,
+        "gallery": [
+          "https://i.ibb.co.com/pr0yck1g/3288001821.jpg",
+          "https://i.ibb.co.com/8n52cgx9/istockphoto-186741762-612x612.jpg",
+          
+          "https://i.ibb.co.com/Vp0hhXmB/painting-service4.jpg"
+        ]
+      },
+      {
+        
+        "number": "paint-2",
+        "title": "Exterior Painting",
+        "providerName": "Chris Thompson",
+        "email": "ChrisThompson@gmail.com",
+        "location": "Brooklyn, NY",
+        "price": 12000,
+        "image": "https://i.ibb.co.com/7Jj1jmTF/close-up-portrait-shot-repairman-wearing-hardhat-176532-31813-1024x683.jpg",
+        "description": "Exterior painting service designed to protect buildings from weather damage while improving appearance. Uses durable, weather-resistant paints for long-term protection and style.",
+        "rating": 4.7,
+        "gallery": [
+          "https://i.ibb.co.com/pvrcbLrk/art-painting-pro-services-exterior-painting-services-in-richmond.jpg",
+          "https://i.ibb.co.com/FkhhyLYH/house-painting.jpg",
+          
+          "https://i.ibb.co.com/4wM50TPh/gettyimages-155369538-612x612.jpg"
+        ]
+      },
+      {
+        "number": "paint-3",
+        "title": "Wall Mural",
+        "providerName": "Daniel Harris",
+        "email": "DanielHarris@gmail.com",
+        "location": "Queens, NY",
+        "price": 15000,
+        "image": "https://i.ibb.co.com/k2Gft47n/Blog-post-image-2023-05-09-T185412-935-800x640-1.png",
+        "description": "Custom wall mural painting service offering artistic designs and creative patterns. Perfect for homes, cafes or offices looking for unique and eye-catching wall art.",
+        "rating": 4.9,
+        "gallery": [
+          "https://i.ibb.co.com/7xF1WqgP/Gibbs-at-work-on-public-mural.jpg",
+          "https://i.ibb.co.com/zWhQ42d8/joanna-painting-winnie-mural.jpg",
+         
+          "https://i.ibb.co.com/zWhQ42d8/joanna-painting-winnie-mural.jpg"
+        ]
+      },
+      {
+        "number": "paint-4",
+        "title": "Fence Painting",
+        "providerName": "Michael Carter",
+        "email": "MichaelCarter@gmail.com",
+        "location": "Bronx, NY",
+        "price": 5000,
+        "image": "https://i.ibb.co.com/PsYB9XZ8/fence-painting-thrive-team-square-e9278f662b616fb32f505d5f65940182-5318fslkqmjt.jpg",
+        "description": "Fence painting service that restores and protects wooden or metal fences. Prevents rust, fading and damage while enhancing outdoor appearance.",
+        "rating": 4.6,
+        "gallery": [
+          "https://i.ibb.co.com/BHDpq9c5/featured-image-cost-to-paint-a-fence.jpg",
+          "https://i.ibb.co.com/1YhHQKpC/Homeowner-Fence-Article-400-X400.jpg",
+          
+          "https://i.ibb.co.com/DxsKW17/3f8416a5d1d563358428d5465225d06b.jpg"
+        ]
+      },
+      {
+        "number": "paint-5",
+        "title": "Furniture Painting",
+        "providerName": "Laura Bennett",
+        "email": "LauraBennett@gmail.com",
+        "location": "Staten Island, NY",
+        "price": 7000,
+        "image": "https://i.ibb.co.com/Y4tjzHJS/istockphoto-906761844-612x612.jpg",
+        "description": "Furniture painting service that refreshes old furniture with modern colors and smooth finishes. Ideal for giving cabinets, tables and chairs a new stylish look.",
+        "rating": 4.8,
+          "gallery": [
+          "https://i.ibb.co.com/jnt3c6N/istockphoto-1279270723-612x612.jpg",
+          "https://i.ibb.co.com/5hHxxFNq/istockphoto-1405185283-612x612.jpg",
+          
+          "https://i.ibb.co.com/PsD6XyqD/stock-photo-furniture-renovation-diy-and-home-improvement-concept-happy-smiling-woman-sanding-old-wo.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "categoryName": "Shifting",
+    "slug": "shifting",
+    "icon": "https://i.ibb.co.com/TxqKxjmB/icons8-shifting-truck-64-removebg-preview.png",
+    "services": [
+      {
+        "number": "shift-1",
+        "title": "House Shifting",
+        "providerName": "Hannah Brooks",
+        "email": "HannahBrooks@gmail.com",
+        "location": "Brooklyn, NY",
+        "price": 10000,
+        "image": "https://i.ibb.co.com/Rk72ThfF/happy-delivery-man-with-packages-pointing-side.jpg",
+        "description": "Complete house shifting service that covers packing, loading, transportation and unloading of all household items. Our trained team carefully handles furniture, electronics, kitchen items and fragile goods using quality packing materials to ensure safe and damage-free relocation to your new home.",
+        "rating": 4.7,
+        "gallery": [
+          "https://i.ibb.co.com/FkvtygS7/two-young-handsome-smiling-movers-wearing-uniforms-are-unloading-the-van-full-of-boxes-house-move.jpg",
+          "https://i.ibb.co.com/jPRPYCyj/400.jpg",
+         
+          "https://i.ibb.co.com/W4Qyf4R4/Moving-Tips3599572041444.jpg"
+        ]
+      },
+      {
+        "number": "shift-2",
+        "title": "Office Shifting",
+        "providerName": "Natalie Evans",
+        "email": "NatalieEvans@gmail.com",
+        "location": "Queens, NY",
+        "price": 15000,
+        "image": "https://i.ibb.co.com/LDKNsN5m/business-moving-timeline-1024x768.jpg",
+        "description": "Professional office shifting service designed for relocating offices, shops and commercial spaces. We ensure safe transportation of office furniture, computers, documents and equipment with minimal downtime, allowing your business operations to resume quickly and smoothly.",
+        "rating": 4.6,
+       "gallery": [
+          "https://i.ibb.co.com/7dCQ9QVH/office-relocation-img-1.jpg",
+          "https://i.ibb.co.com/0p64nhV7/office-moving-checklist-tips-for-office-relocation.jpg",
+         
+          "https://i.ibb.co.com/gbwkh5Hx/3.jpg"
+        ]
+      }
+      
+      
+      
+     
+    ]
+  },
+  {
+    "categoryName": "Plumbing",
+    "slug": "plumbing",
+    "icon": "https://i.ibb.co.com/tPPyrkDz/icons8-drain-64-removebg-preview.png",
+    "services": [
+      {
+        "number": "plumb-1",
+        "title": "Pipe Fixing",
+        "providerName": "John Wilson",
+        "email": "John@gmail.com",
+        "location": "Brooklyn, NY",
+        "price": 3000,
+        "image": "https://i.ibb.co.com/NnxHXxCR/female-construction-site-engineer-with-helmet-high-quality-photo-114579-62486.avif",
+        "description": "Pipe fixing service for repairing cracked, broken or leaking water pipes in residential and commercial properties. Our skilled plumbers use modern tools and durable materials to restore proper water flow, prevent leakage and protect walls and floors from water damage.",
+        "rating": 4.7,
+        "gallery": [
+          "https://i.ibb.co.com/twyhYNcQ/gettyimages-184641341-612x612.jpg",
+          "https://i.ibb.co.com/G35ZNRzQ/istockphoto-2158437160-2048x2048.jpg",
+        
+          "https://i.ibb.co.com/PG38WxTZ/istockphoto-2142837160-2048x2048.jpg"
+        ]
+      },
+      {
+        "number": "plumb-2",
+        "title": "Leak Repair",
+        "providerName": "Sarah Collins",
+        "email": "SarahCollins@gmail.com",
+        "location": "Queens, NY",
+        "price": 2500,
+        "image": "https://i.ibb.co.com/PZX6pBS5/happy-young-builder-woman-construction-uniform-safety-helmet-holding-wrench-looking-front-smiling-co.avif",
+        "description": "Leak repair service that accurately detects hidden water leaks in bathrooms, kitchens and pipelines. Timely repair helps reduce water wastage, prevent mold growth and protect building structures from long-term damage.",
+        "rating": 4.6,
+         "gallery": [
+          "https://i.ibb.co.com/p6HpPMjD/istockphoto-921346102-612x612.jpg",
+          "https://i.ibb.co.com/PsS0GhfX/Technician-Plumber-Using-A-Wrench-to-repair-water-pipe-1024x683.jpg",
+        
+          "https://i.ibb.co.com/wNwNr05R/Blog-Photos-15.jpg"
+        ]
+      },
+      {
+        "number": "plumb-3",
+        "title": "Drain Cleaning",
+        "providerName": "Emily Johnson",
+        "email": "EmilyJohnson@gmail.com",
+        "location": "Bronx, NY",
+        "price": 2000,
+        "image": "https://i.ibb.co.com/JFxs48T5/male-builder-uniform-helmet-gloves-mask-looking-away-with-crossed-arms-looking-careful-front-view-17.avif",
+        "description": "Drain cleaning service designed to remove blockages, grease, hair and waste buildup from drainage systems. Ensures smooth water flow, eliminates bad odors and reduces the risk of future pipe damage.",
+        "rating": 4.5,
+       "gallery": [
+          "https://i.ibb.co.com/fzrZYLfZ/Drain-cleaning-1.jpg",
+          "https://i.ibb.co.com/6cKvPB43/istockphoto-2154917134-170667a.jpg",
+        
+          "https://i.ibb.co.com/DD8p6QKZ/Just-Drains-Philly-Sewer-Rooter-scaled.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "categoryName": "Electrical",
+    "slug": "electrical",
+    "icon": "https://i.ibb.co.com/Wp745pvZ/icons8-electricity-94-removebg-preview.png",
+    "services": [
+      {
+        "number": "elec-1",
+        "title": "Wiring Repair",
+        "providerName": "Chloe Anderson",
+        "email": "Chloe@gmail.com",
+        "location": "Manhattan, NY",
+        "price": 4000,
+        "image": "https://i.ibb.co.com/HfMXwbWZ/pngtree-female-worker-with-notepad-and-hard-hat-indoors-photo-image-51122048.jpg",
+        "description": "Electrical wiring repair service that fixes faulty, damaged or outdated wiring systems. Helps prevent short circuits, power failures and fire hazards while ensuring a safe and stable electricity supply throughout your home or office.",
+        "rating": 4.8,
+        "gallery": [
+          "https://i.ibb.co.com/G44j4CfL/man-electrical-technician-working-switchboard-with-fuses.jpg",
+          "https://i.ibb.co.com/gb4tHF0G/man-electrical-technician-working-switchboard-with-fuses-uses-tablet.jpg",
+        
+          "https://i.ibb.co.com/qL0nmRDn/young-adult-electrician-civil-engineer-screwing-equipment-into-fuse-box.jpg"
+        ]
+      },
+      {
+        "number": "elec-2",
+        "title": "Light Installation",
+        "providerName": "Alex Brown",
+        "email": "Alex@gmail.com",
+        "location": "Brooklyn, NY",
+        "price": 2000,
+        "image": "https://i.ibb.co.com/HT5rbNJ5/woman-engineer-wearing-construction-vest-safety-helmet-standing-with-arms-crossed-with-serious-face.avif",
+        "description": "Professional light installation service for indoor and outdoor lighting fixtures. Includes proper wiring, mounting and safety testing to enhance brightness, energy efficiency and overall interior appearance.",
+        "rating": 4.7,
+        "gallery": [
+          "https://i.ibb.co.com/q2Bpykt/istockphoto-1263134450-612x612.jpg",
+          "https://i.ibb.co.com/SXnck4My/istockphoto-1469508136-612x612.jpg",
+        
+          "https://i.ibb.co.com/Y7LjXRSM/Screen-Shot-2024-02-06-at-3-58-31-PM.png"
+        ]
+      },
+      {
+        "number": "elec-3",
+        "title": "Fan Installation",
+        "providerName": "David Lee",
+        "email": "David@gmail.com",
+        "location": "Queens, NY",
+        "price": 1500,
+        "image": "https://i.ibb.co.com/qL1m3416/surprised-young-builder-girl-holds-hammer-points-up-isolated-orange-background-141793-34667.avif",
+        "description": "Fan installation service for ceiling, wall-mounted and exhaust fans. Ensures correct alignment, vibration-free operation and improved air circulation for comfortable living and working environments.",
+        "rating": 4.6,
+         "gallery": [
+          "https://i.ibb.co.com/Y7YkDGgD/ceiling-fans-installation-udg-Iv-N-1200x630.jpg",
+          "https://i.ibb.co.com/Nn7LPBkn/istockphoto-170618095-612x612.jpg",
+        
+          "https://i.ibb.co.com/dwCG2JdB/istockphoto-1468264064-612x612.jpg"
+        ]
+      },
+      {
+        "number": "elec-4",
+        "title": "AC Wiring",
+        "providerName": "Sophia Turner",
+        "email": "Sophia@gmail.com",
+        "location": "Bronx, NY",
+        "price": 5000,
+        "image": "https://i.ibb.co.com/Qvz930Cg/woman-worker-holding-clipboard-white-background-high-quality-photo-114579-61082.avif",
+        "description": "AC wiring service providing dedicated electrical connections for air conditioners. Ensures stable power supply, improved performance, reduced energy loss and enhanced electrical safety.",
+        "rating": 4.7,
+         "gallery": [
+          "https://i.ibb.co.com/4ngS3j5g/360-F-750484741-Z72-Nz-Bj-UBLMj-Ntn-NWEh-MNOgd-Akv84-UXv.jpg",
+          "https://i.ibb.co.com/zWYn4zGz/ac-service3.jpg",
+        
+          "https://i.ibb.co.com/YBH809G6/istockphoto-2122076165-612x612.jpg"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+ @import "tailwindcss";
+@plugin "daisyui"; 
+
+
+ @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  font-family: "Roboto", sans-serif;
+  font-style: normal;
+} 
+
+
+
+/* Smooth transition for theme toggle */
+html {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Optional default dark background */
+body {
+  @apply bg-white text-gray-900;
+}
+.dark body {
+  @apply bg-gray-900 text-white;
+}
